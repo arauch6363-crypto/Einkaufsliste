@@ -50,6 +50,22 @@ _Vermeiden_: Abteilung, Gruppe
 Mengen desselben Produkts zu einem Artikel zusammenführen. Gleiche Einheiten werden addiert, verschiedene Einheiten stehen nebeneinander („200 g + 3 Stk“). Ein Eintrag ohne Menge zählt als „+ etwas“. Es wird nie zwischen Einheiten umgerechnet.
 _Vermeiden_: Zusammenfassen, Mergen
 
+**Anteil**:
+Der Beitrag zur Menge eines Artikels, der aus einer Quelle stammt: entweder von einem Gericht (mit Portionenzahl) oder von Hand eingetragen. Wird ein Gericht von der Einkaufsliste genommen, verschwinden nur seine Anteile.
+_Vermeiden_: Herkunft, Position
+
+**Vorrat**:
+Ein Produkt, das der Haushalt normalerweise im Haus hat (Salz, Öl, Mehl). Steht ein Vorrat in einem Rezept, kommt er nicht automatisch auf die Einkaufsliste, sondern nur als Rückfrage.
+_Vermeiden_: Grundzutat, Basics
+
+**Stammartikel**:
+Ein Produkt, das der Haushalt laut seiner Einkaufshistorie regelmäßig kauft.
+_Vermeiden_: Favorit, Dauerartikel
+
+**Vorschlag**:
+Ein Gericht oder Stammartikel, den die App aus den bisherigen Gewohnheiten des Haushalts anbietet. Er landet erst auf der Liste, wenn ihn jemand annimmt.
+_Vermeiden_: Empfehlung
+
 ### Organisation
 
 **Termin**:
