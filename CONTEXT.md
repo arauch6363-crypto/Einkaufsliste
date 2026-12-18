@@ -47,7 +47,7 @@ Eine Gruppe von Artikeln, nach der die Einkaufsliste sortiert ist (z. B. Obst & 
 _Vermeiden_: Abteilung, Gruppe
 
 **Aggregieren**:
-Mengen desselben Produkts zu einem Artikel zusammenführen. Gleiche Einheiten werden addiert, verschiedene Einheiten stehen nebeneinander („200 g + 3 Stk“). Ein Eintrag ohne Menge zählt als „+ etwas“. Es wird nie zwischen Einheiten umgerechnet.
+Mengen desselben Produkts zu einem Artikel zusammenführen. Gleiche Einheiten werden addiert, verschiedene Einheiten stehen nebeneinander („200 g + 3 Stk“). Ein Eintrag ohne Menge zählt als „+ etwas“. Zwischen Gewicht, Volumen und Stück wird nie umgerechnet (kg und g bzw. l und ml gelten als dieselbe Einheit).
 _Vermeiden_: Zusammenfassen, Mergen
 
 **Anteil**:
