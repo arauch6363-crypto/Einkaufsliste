@@ -1,0 +1,3 @@
+# Eigene App ersetzt FamilyWall, statt auf FamilyWall aufzusetzen
+
+Wir wollten ursprünglich nur einen „smarten Zulieferer“ bauen, der in die bestehende FamilyWall-Einkaufsliste schreibt. FamilyWall bietet aber keine öffentliche Schnittstelle für eigene Apps. Deshalb ersetzt die App FamilyWall für Andreas und Maike vollständig: Einkauf, Gerichte, Kalender und To-dos. Übernommen werden einmalig die bereinigten Gerichte aus „Plat du jour“, die künftigen Termine, die direkt in FamilyWall angelegt wurden, und die Einkaufshistorie, die nur als Grundlage für Vorschläge dient. To-dos und alle übrigen FamilyWall-Listen werden nicht übernommen.

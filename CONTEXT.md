@@ -66,6 +66,14 @@ _Vermeiden_: Favorit, Dauerartikel
 Ein Gericht oder Stammartikel, den die App aus den bisherigen Gewohnheiten des Haushalts anbietet. Er landet erst auf der Liste, wenn ihn jemand annimmt.
 _Vermeiden_: Empfehlung
 
+**Einkauf abschließen**:
+Die abgehakten Artikel von der Einkaufsliste entfernen und in die Einkaufshistorie übernehmen.
+_Vermeiden_: Liste leeren, Reset
+
+**Einkaufshistorie**:
+Alle bisher abgeschlossenen Einkäufe, einschließlich der aus FamilyWall übernommenen. Grundlage für Stammartikel und Vorschläge.
+_Vermeiden_: Verlauf, Log
+
 ### Organisation
 
 **Termin**:
